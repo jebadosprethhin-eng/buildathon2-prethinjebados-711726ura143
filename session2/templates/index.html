@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head><title>Guestbook</title></head>
 <body>
@@ -18,16 +19,3 @@
   {% endfor %}
 </body>
 </html>
-{{ ... }} tells Flask to fill in a value (like how many messages there are, m.name, and m.message).
-
-  
-{% for ... %} ... {% endfor %} loops through all messages (newest first with |reverse), or shows "No messages yet. Be the first!" if the list is empty.
-
-  
-(If you saw those {{ }} tags on the web page, it means the file wasn't served by Flask yet.)
-
-  
-
-To run it with Flask, we still need to move session2 to the main folder and rename template to templates.
-
-Shall I do those folder steps for you and tell you what each command does? (Or if you want to run it yourself in the terminal, run Move-Item project-flask\session2 session2.)
